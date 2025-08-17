@@ -1,0 +1,98 @@
+body {
+  background-image: url('https://tse3.mm.bing.net/th/id/OIP.YDWDrhh4CzwvZZxy2HPMNgHaEo?pid=Api&P=0&h=180');
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+header h1 {
+  text-align: center;
+  color: blanchedalmond;
+}
+header span {
+  color:rgba(245, 65, 5, 0.715);
+  
+}
+
+nav ul{
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  
+}
+
+nav ul li{
+  margin: 0 15px;
+}
+ul li a {
+  background-color: rgba(59, 58, 56, 0.5);
+  color: blanchedalmond;
+  padding: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+ul li a:hover {
+  background-color: rgba(108, 106, 104, 0.5);
+}
+
+.hero {
+  text-align: center;
+  color: blanchedalmond;
+}
+
+.line {
+  background-color: bisque;
+  height: 1px;
+  margin-bottom: 30px;
+  
+}
+
+.products {
+  display: flex;
+}
+
+.products article {
+  margin-left: 25px;
+  margin-right: 25px;
+  height: 350px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px;
+  color:blanchedalmond;
+  border-radius: 5px;
+  background-color: rgba(105, 28, 16, 0.3);
+  box-shadow: 2px 2px 28px rgb(77, 61, 61);
+  text-align: center;
+}
+
+article img {
+  width:300px;
+  height: 200px;
+  object-fit:fill;
+  padding-right: 10px;
+  padding-left: 12px;
+  
+}
+
+.products article:hover {
+  background-color: rgba(96, 70, 43, 0.5);
+}
+
+aside {
+  margin-top: 30px;
+  border-left: 4px solid bisque;
+  text-align: center;
+  padding: 5px;
+  background-color: rgba(117, 112, 51, 0.3);
+  color: blanchedalmond;
+}
+
+footer {
+  text-align: center;
+  color: blanchedalmond;
+  margin-top: 2rem;
+  background-color: rgba(64, 27, 27, 0.5);
+}
